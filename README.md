@@ -29,7 +29,7 @@ It helps developers compare agent configurations while tracking outcomes, runtim
 
 **Central South University** · 2019–2023
 
-- GPA: **85.23/100**
+- National Award, China College Students' Innovation and Entrepreneurship Competition
 - Huawei Intelligent Foundation Scholarship
 - Outstanding Student Leader, Central South University
 
