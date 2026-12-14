@@ -1,4 +1,4 @@
-# Hi, I'm ShiHuiwen-creat 👋
+# Hi, I'm ShiHuiwen 👋
 
 I'm a software engineer interested in **coding agents, agent evaluation, tool use, and reproducible AI systems**.
 
